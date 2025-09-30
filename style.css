@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  width: 100%;
+  height: 100%;
+  background-image: url(https://images.unsplash.com/photo-1671544646787-7f183d6e2369?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  background-position: center;
+  text-align: center;
+  padding-top: 150px;
+  color: #fff;
+}
+h1 {
+  font-size: 50px;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 20px;
+  font-style: italic;
+  font-weight: 100;
+}
+p {
+  padding-bottom: 10px;
+}
+button {
+  font-family: "Montserrat", sans-serif;
+  padding: 10px 20px;
+  font-weight: 600;
+  background: #ffffff4e;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  font-style: italic;
+  font-size: 13px;
+}
+.overlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.418);
+  position: absolute;
+  top: 0;
+}
+#content {
+  z-index: 20;
+  position: relative;
+}
